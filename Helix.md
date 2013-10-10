@@ -1,6 +1,3 @@
-Helix
-=====
-
 Open Source MVC framework for building Web Applications using Java, C++, or C#
 
 Official Website now on-line: [http://www.helixsdk.org/](http://www.helixsdk.org/ "Helix SDK")
